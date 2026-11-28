@@ -1,4 +1,4 @@
-/* GENERAL SETTINGS */
+
 
 * {
     margin: 0;
@@ -22,7 +22,7 @@ a {
 }
 
 
-/* NAVIGATION */
+
 
 .navbar {
     display: flex;
@@ -62,7 +62,7 @@ a {
 }
 
 
-/* HERO SECTION */
+
 
 .hero {
     min-height: 570px;
@@ -157,7 +157,7 @@ a {
 }
 
 
-/* PROFILE PHOTO */
+
 
 .photo-container {
     text-align: center;
@@ -226,7 +226,7 @@ a {
 }
 
 
-/* GENERAL SECTIONS */
+
 
 .section {
     padding: 90px 12%;
@@ -256,7 +256,7 @@ a {
 }
 
 
-/* ABOUT SECTION */
+
 
 .about-content {
     max-width: 850px;
@@ -270,8 +270,6 @@ a {
     font-size: 16px;
 }
 
-
-/* SKILLS SECTION */
 
 .skills-section {
     background: #0d1526;
@@ -314,7 +312,7 @@ a {
 }
 
 
-/* PROJECTS SECTION */
+
 
 .projects-grid {
     display: grid;
@@ -369,7 +367,7 @@ a {
 }
 
 
-/* CONTACT SECTION */
+
 
 .contact-section {
     background: #0d1526;
@@ -384,7 +382,7 @@ a {
 }
 
 
-/* FOOTER */
+
 
 footer {
     background: #080d1a;
@@ -400,7 +398,7 @@ footer p {
 }
 
 
-/* RESPONSIVE DESIGN */
+
 
 @media (max-width: 900px) {
 
