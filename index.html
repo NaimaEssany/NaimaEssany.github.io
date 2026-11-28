@@ -92,40 +92,15 @@
 
             <div class="profile-photo">
 
-                <div class="photo-placeholder"
-                     id="photoPlaceholder"
-                     hidden>
-                    NE
-                </div>
-
                 <img
-                    id="profileImage"
                     src="naima.jpeg"
                     alt="Naima Essany profile photo"
-                >
-
-                <button
-                    type="button"
-                    class="upload-photo-btn"
-                    id="choosePhoto"
-                    aria-label="Change profile photo"
-                    title="Change your photo">
-
-                    +
-
-                </button>
-
-                <input
-                    type="file"
-                    id="photoUpload"
-                    accept="image/*"
-                    hidden
                 >
 
             </div>
 
             <p class="photo-hint">
-                My profile
+                Robotics & IoT Engineering Student
             </p>
 
         </div>
@@ -297,27 +272,21 @@
 
                 <a href="mailto:essanynaima.25@ump.ac.ma"
                    class="btn">
-
                     Email Me
-
                 </a>
 
                 <a href="https://www.linkedin.com/in/naima-essany-64bb623b7/"
                    target="_blank"
                    rel="noopener noreferrer"
                    class="btn btn-outline">
-
                     LinkedIn
-
                 </a>
 
                 <a href="https://github.com/NaimaEssany"
                    target="_blank"
                    rel="noopener noreferrer"
                    class="btn btn-outline">
-
                     GitHub
-
                 </a>
 
             </div>
@@ -343,72 +312,6 @@
         </p>
 
     </footer>
-
-
-    <!-- PROFILE PHOTO UPLOAD -->
-    <script>
-
-        const choosePhoto = document.getElementById("choosePhoto");
-
-        const photoUpload = document.getElementById("photoUpload");
-
-        const profileImage = document.getElementById("profileImage");
-
-        const photoPlaceholder = document.getElementById("photoPlaceholder");
-
-        let currentImageURL = null;
-
-
-        choosePhoto.addEventListener("click", () => {
-
-            photoUpload.click();
-
-        });
-
-
-        photoUpload.addEventListener("change", () => {
-
-            const file = photoUpload.files[0];
-
-            if (!file) {
-                return;
-            }
-
-            if (!file.type.startsWith("image/")) {
-
-                alert("Please select a valid image.");
-
-                photoUpload.value = "";
-
-                return;
-            }
-
-            if (file.size > 5 * 1024 * 1024) {
-
-                alert("Please choose an image smaller than 5 MB.");
-
-                photoUpload.value = "";
-
-                return;
-            }
-
-            if (currentImageURL) {
-
-                URL.revokeObjectURL(currentImageURL);
-
-            }
-
-            currentImageURL = URL.createObjectURL(file);
-
-            profileImage.src = currentImageURL;
-
-            profileImage.hidden = false;
-
-            photoPlaceholder.hidden = true;
-
-        });
-
-    </script>
 
 </body>
 
